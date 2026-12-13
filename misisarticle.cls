@@ -216,12 +216,12 @@
   ]%
   \ifx\@abstracttext\empty\else
     {\parindent=0.51cm
-     \textbf{Аннотация - \@abstracttext}\par
+     \textbf{Аннотация — \@abstracttext}\par
      \vspace{0.25\baselineskip}}%
   \fi
   \ifx\@keywordstext\empty\else
     {\parindent=0.48cm
-     \textbf{Ключевые слова - \@keywordstext}\par
+     \textbf{Ключевые слова — \@keywordstext}\par
      \vspace{0.25\baselineskip}}%
   \fi
 }
